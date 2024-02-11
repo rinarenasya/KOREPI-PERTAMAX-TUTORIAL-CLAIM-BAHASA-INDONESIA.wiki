@@ -1,8 +1,7 @@
 # 1. YANG BELUM MASUK DICORDNYA KOREPI DILIHAT VIDEONYA YA (YANG UDAH SKIP AJA LANGSUNG KE STEP 2)
 ![link video here](https://github.com/rinarenasya/KOREPI-PERTAMAX-TUTORIAL-CLAIM-BAHASA-INDONESIA/assets/159468276/4289e4dc-dd76-4b24-88ce-309eb96fde49)
 
-# LINK VIDEO
-https://youtu.be/B-lXrkaSbTo
+# LINK VIDEO https://youtu.be/B-lXrkaSbTo
 
 # 2. YANG BARU JOIN JANGAN LUPA DI CENTANG YA KAK ✅
 ![Screenshot 2024-02-08 234346](https://github.com/rinarenasya/KOREPI-PERTAMAX-TUTORIAL-CLAIM-BAHASA-INDONESIA/assets/159468276/a2f368ad-05bb-45c2-8171-b6385cbcf9cc)
@@ -19,8 +18,7 @@ https://youtu.be/B-lXrkaSbTo
 # 6. UNTUK CARA PASANG FILENYA BISA DILIHAT VIDEO BERIKUT
 ![link video here](https://github.com/rinarenasya/KOREPI-PERTAMAX-TUTORIAL-CLAIM-BAHASA-INDONESIA/assets/159468276/e070fae3-b185-4b15-a751-6f459bf8e47d)
 
-# LINK VIDEO
-https://youtu.be/lG7z3gxVbzU
+# LINK VIDEO https://youtu.be/lG7z3gxVbzU
 
 # 7.CARA MENGECEK KAPAN CHEATNYA EXPIRED KLIK 3 DI #micah-bot-verif
 ![2](https://github.com/rinarenasya/KOREPI-PERTAMAX-TUTORIAL-CLAIM-BAHASA-INDONESIA/assets/159468276/f93bc378-a6b1-4a32-b55a-5b88c2b0da46)
