@@ -24,4 +24,5 @@
 ![2](https://github.com/rinarenasya/KOREPI-PERTAMAX-TUTORIAL-CLAIM-BAHASA-INDONESIA/assets/159468276/f93bc378-a6b1-4a32-b55a-5b88c2b0da46)
 
 # IF DONE WILL BE LIKE THIS
-![Screenshot 2024-02-08 10313e0](https://github.com/rinarenasya/KOREPI-PERTAMAX-TUTORIAL-CLAIM-BAHASA-INDONESIA/assets/159468276/969df2eb-6b14-41b6-aaf8-74ae3aabdd16)
+![Screenshot 2024-02-08 10313e0](https://github.com/rinarenasya/KOREPI-PERTAMAX-TUTORIAL-CLAIM-BAHASA-INDONESIA/assets/159468276/d1fffff3-7cfb-4390-9320-6eb0de7b2fcd)
+
