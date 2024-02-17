@@ -120,3 +120,10 @@
 > - No Camera Blur (Sponsor)
 > - No Footprints (Sponsor)
 > - No Burst Animation (Sponsor)
+
+```
+ SPIRAL ABYSS TEST RECOMMENDATION
+• Disable Infinite Stamina (use Replace move sync packet only)
+• Attack MultiHIT <10 (below ten)
+• No Sprint Cooldown
+• No Bow Cooldown
