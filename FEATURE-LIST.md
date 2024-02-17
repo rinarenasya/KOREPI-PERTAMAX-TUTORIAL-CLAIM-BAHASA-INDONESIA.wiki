@@ -1,28 +1,27 @@
 # FEATURE LIST
 # PERTAMAX CAN USE ALL FEATURE
 
-### Player
+### PLAYER
 - Attack Effect
 > - Multi-Hit Mode. Note:Recommended below `10`. (High Risk)
 > - Multi-Target. Note:Recommended default.
 > - Multi-Animation. Not recommended (for fun only use you own risk)
-> - Attack Speed. Recommended around `1.5-3` 3 max
+> - Attack Speed. Recommended around `1.5-3` max `3`.
 > - Custom Element
 > - Infuse Element
 > - Auto Weakspot
 > - Critical Hit (Sponsor)
 > - Nullify Incoming Element
-
 - Auto Run
 - Bunny hoop (long jump)(Sponsor)
 - Cooldown Effects Note:Can use any value for CD, but don't spam it.
-- Extra Movements (Sponsor) Note:Recommended using default
+- Extra Movements (Sponsor) Note:Recommended using default.
 - Fall Control
-- God Mode Note:be careful if use in the abbys
-- Infinite Stamina Note:Recommended to use Replace move sync packet only (Disable Inf Stamina)
-- No-Clip Note:Recommended speed 1-20 (depend your internet when lag reduce the speed)
+- God Mode Note:be careful if use in the abbys.
+- Infinite Stamina Note:Recommended to use Replace move sync packet only (Disable Infinite Stamina)
+- No-Clip Note:Recommended speed `1-20` (depend your internet when lag reduce the speed)
 - Player Speed
-> - Recommended 1.5 max
+> - Recommended `1.5` max.
 > - Extra Movements is recommended since its better synced with the server (safer) (Sponsor)
 - Remote Utility (PERTAMAX)
 > - Claim Daily Commission everywhere
@@ -34,3 +33,39 @@
 > - Spawn Gadgets (and skills)
 > - Summon Monster (consider them as your punching bag)
 > - Summon Item (only 3D model, can't pickup)
+
+# WORLD
+- Auto Activate Teleport (Sponsor)
+- Auto Challenge
+- Auto Cook (PERTAMAX)
+- Auto Destroy Objects Note:Recommended below `20m`.(PERTAMAX)
+- Auto Fish (PERTAMAX)
+- Auto Loot
+> - Recommended below `10m` for normal use and `20m` if using custom tp.
+> - Recommended if not use custom tp can `40m`
+> - Note: Higher distance need higher delay too.
+- Auto Seelie (if not use it disable)
+- Auto Talk
+> - Fast Dialog Note:recommended default speed `5`.
+> - Skip Dialog (Safer than fast dialog default speed)(Sponsor)
+- Auto Tree Farm (PERTAMAX)
+- Elemental Aura (Sponsor)
+> - Low delay times will increase the chance of detection.
+- Game Speed (Not recommended to use)
+- Kill Aura (PERTAMAX)
+> - note:Crash damage value should not be too high or will merit a ban.
+> - Recommended range default.
+> - Note:Instant Kill is risky and abuse will merit a ban.
+> - Recommended settings are Crash dmg percentage `2-3`.
+- Mob Vacuum (PERTAMAX)
+> - Recommended below `20m`.
+- Vacuum Loot (PERTAMAX)
+> - Recommended below `20m`.
+- Other
+> - dumb enemies(can risk in abbys)
+> - permanent elemental sight
+> - freeze enemies (can risk in abbys)
+> - open team immediately
+> - skip enhance animation
+- Auto Puzzle (PERTAMAX) coming soon
+- Auto Domain (PERTAMAX) coming soon|
