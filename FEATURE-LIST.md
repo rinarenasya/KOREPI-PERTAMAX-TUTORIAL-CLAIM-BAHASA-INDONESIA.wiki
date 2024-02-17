@@ -25,12 +25,12 @@
 > Recommended 1.5 max
 > Extra Movements is recommended since its better synced with the server (safer) (Sponsor)
 - Remote Utility (PERTAMAX)
-> -Claim Daily Commission everywhere
-> -Spawn Crafting & Forging Table
-> -Combine everywhere (Craft or make condensed resin with just a button)
-> -Summon NPC
-> -Worship Statue 
-> -Change Traveler Element
-> -Spawn Gadgets (and skills)
-> -Summon Monster (consider them as your punching bag)
-> -Summon Item (only 3D model, can't pickup)
+> - Claim Daily Commission everywhere
+> - Spawn Crafting & Forging Table
+> - Combine everywhere (Craft or make condensed resin with just a button)
+> - Summon NPC
+> - Worship Statue 
+> - Change Traveler Element
+> - Spawn Gadgets (and skills)
+> - Summon Monster (consider them as your punching bag)
+> - Summon Item (only 3D model, can't pickup)
