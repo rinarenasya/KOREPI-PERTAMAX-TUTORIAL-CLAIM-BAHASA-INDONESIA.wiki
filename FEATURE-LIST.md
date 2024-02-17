@@ -1,10 +1,12 @@
 ### FEATURE LIST
+# PERTAMAX CAN USE ALL FEATURE
+
 # World
 ### - Auto Activate Teleport (Sponsor)
 ### - Auto Challenge
 ### - Auto Cook (PERTAMAX)
-### - Auto Destroy Objects (PERTAMAX)[0m[2;34m[0m
-‣ Recommended below `20m`.
+### - Auto Destroy Objects (PERTAMAX) ‣ Recommended below `20m`.
+
 [2;34m[1;34m### - Auto Fish (PERTAMAX)
 ### - Auto Loot[0m[2;34m[0m
 ‣ Recommended below `10m` for normal use and `20m` if using custom tp.
