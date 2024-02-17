@@ -68,4 +68,18 @@
 > - open team immediately
 > - skip enhance animation
 - Auto Puzzle (PERTAMAX) coming soon
-- Auto Domain (PERTAMAX) coming soon|
+- Auto Domain (PERTAMAX) coming soon
+
+# TELEPORT
+- Oculi Teleport (beware oculi locked)
+- Chest Teleport (beware locked place)
+- Custom Teleports
+> - Recommended delay `15s+` Interpolation `0,1`
+- Map Teleport
+> - Map Teleport
+> - Fast TP (Not Recommended)
+- Quest Teleport
+- ESP (max distance `40m`)
+
+## Note: All teleports should be done above 15s delay for safety dont spam it.
+
