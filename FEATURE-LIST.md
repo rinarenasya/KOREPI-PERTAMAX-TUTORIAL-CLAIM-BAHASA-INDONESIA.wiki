@@ -1,8 +1,6 @@
-```ansi
-[2;31m[1;31m[4;31m[1;31m###### FEATURES ######[0m[4;31m[0m[1;31m[0m[2;31m[0m
-[2;35m[1;35m[4;35m[4;31m[0m[4;35m[0m[1;35m[0m[2;35m[0m
-[2;35m[4;35m[1;35m## World[0m[4;35m[0m[2;35m[0m
-[2;34m[1;34m### - Auto Activate Teleport (Sponsor)
+### FEATURE LIST
+# World
+### - Auto Activate Teleport (Sponsor)
 ### - Auto Challenge
 ### - Auto Cook (PERTAMAX)
 ### - Auto Destroy Objects (PERTAMAX)[0m[2;34m[0m
