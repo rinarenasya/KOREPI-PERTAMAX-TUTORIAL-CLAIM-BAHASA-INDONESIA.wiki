@@ -22,8 +22,8 @@
 - Infinite Stamina Note:Recommended to use Replace move sync packet only (Disable Inf Stamina)
 - No-Clip Note:Recommended speed 1-20 (depend your internet when lag reduce the speed)
 - Player Speed
-> Recommended 1.5 max
-> Extra Movements is recommended since its better synced with the server (safer) (Sponsor)
+> - Recommended 1.5 max
+> - Extra Movements is recommended since its better synced with the server (safer) (Sponsor)
 - Remote Utility (PERTAMAX)
 > - Claim Daily Commission everywhere
 > - Spawn Crafting & Forging Table
