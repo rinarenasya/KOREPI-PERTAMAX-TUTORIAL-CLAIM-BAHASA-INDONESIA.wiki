@@ -1,4 +1,6 @@
-# FEATURE LIST
+# KOREPI FEATURE LIST
+![232323](https://github.com/rinarenasya/KOREPI-PERTAMAX-TUTORIAL-CLAIM-BAHASA-INDONESIA/assets/159468276/a71d42ca-d1f1-4157-96db-19c19db40c96)
+
 # PERTAMAX CAN USE ALL FEATURE
 
 ### PLAYER
@@ -83,3 +85,38 @@
 
 ## Note: All teleports should be done above 15s delay for safety dont spam it.
 
+# VISUALS
+- Animation Changer (PERTAMAX)
+- Camera Zoom
+- Constellation Modifier (PERTAMAX)
+- Custom Profile
+- Custom Weather (PERTAMAX)
+- Emotion Changer (PERTAMAX)
+- Extra Visual Settings
+- FPS Unlock
+- Fake Time
+- Flycloack Modifier (PERTAMAX)
+- Free Camera
+- Hide UI
+> - Hide UI
+> - Hide Ping (Sponsor)
+> - Hide HP Bar (Sponsor)
+> - Hide Team HP Bar (Sponsor)
+- Map Zoom
+- Monster Changer
+- Skin Modifier (PERTAMAX)
+- Texture Changer
+- Others
+> - Show Chest Indicator
+> - Enable Peeking
+> - No Fog
+> - No Grass
+> - No Map Fog
+> - Paimon Follow
+> - Dolphin Dive
+> - GM Icon
+> - Menu Unlocker
+> - No Camera Shake (Sponsor)
+> - No Camera Blur (Sponsor)
+> - No Footprints (Sponsor)
+> - No Burst Animation (Sponsor)
