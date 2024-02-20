@@ -5,9 +5,9 @@
 
 ### PLAYER
 - Attack Effect
-> - Multi-Hit Mode. Note:Recommended below `10`. (High Risk)
-> - Multi-Target. Note:Recommended default.
-> - Multi-Animation. Not recommended (for fun only use you own risk)
+> - Multi-Hit Mode. Recommended below `10`.(Above 10 high Risk)
+> - Multi-Target. Recommended default.
+> - Multi-Animation. Not recommended can get bug when use kazuha and make lag if spam attack/skill (for fun only use you own risk)
 > - Attack Speed. Recommended around `1.5-3` max `3`.
 > - Custom Element
 > - Infuse Element
@@ -15,7 +15,7 @@
 > - Critical Hit (Sponsor)
 > - Nullify Incoming Element
 - Auto Run
-- Bunny hoop (long jump)(Sponsor)
+- Bunny hoop. long jump (Sponsor)
 - Cooldown Effects Note:Can use any value for CD, but don't spam it.
 - Extra Movements (Sponsor) Note:Recommended using default.
 - Fall Control
