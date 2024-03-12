@@ -1,1 +1,3 @@
 # Bisa klik disini untuk bahasa indonesia [klik disini](https://github.com/rinarenasya/KOREPI-PERTAMAX-TUTORIAL-CLAIM-BAHASA-INDONESIA/wiki/KOREPI%E2%80%90PERTAMAX%E2%80%90TUTORIAL%E2%80%90CLAIM%E2%80%90BAHASA%E2%80%90INDONESIA-by-rinarenasya)
+
+# Can click here for english tutorial [click here](https://github.com/rinarenasya/KOREPI-PERTAMAX-TUTORIAL-CLAIM-BAHASA-INDONESIA/wiki/KOREPI%E2%80%90PERTAMAX%E2%80%90TUTORIAL%E2%80%90CLAIM%E2%80%90BAHASA%E2%80%90INDONESIA-by-rinarenasya)
