@@ -69,7 +69,7 @@
 > - freeze enemies. Can risk in abbys
 > - open team immediately.
 > - skip enhance animation.
-- Auto Puzzle. (PERTAMAX) coming soon
+- Auto Puzzle. (PERTAMAX)
 - Auto Domain. (PERTAMAX) coming soon
 
 # TELEPORT
