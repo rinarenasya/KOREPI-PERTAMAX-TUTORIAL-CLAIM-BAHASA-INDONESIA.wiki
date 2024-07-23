@@ -1,6 +1,6 @@
 
 ---
-# 🌟 Tutorial Verifikasi Bot Micah 🌟
+# 🌟 Tutorial Korepi Paid 🌟
 
 ### 1. Langsung ke Bagian `#🔑｜micah-bot-verify!`
 ![Micah bot verify](https://github.com/user-attachments/assets/78ac70b6-9fb4-4e7b-a136-e19964b363ea)
