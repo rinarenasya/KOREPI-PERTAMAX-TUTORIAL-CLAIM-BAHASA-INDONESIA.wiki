@@ -4,7 +4,7 @@
 # 🌟 Paid Korepi Tutorial 🌟
 
 ### 1. Direct Access to `#🔑｜micah-bot-verify!`
-![Step 1 Screenshot](https://github.com/user-attachments/assets/f2cea6bf-6080-4a15-af90-640f97ece128)
+![Micah bot verify](https://github.com/user-attachments/assets/78ac70b6-9fb4-4e7b-a136-e19964b363ea)
 
 ### 2. Select Option `1. Bind card str` (Make sure not to select the wrong option)
 ![Step 2 Screenshot](https://github.com/user-attachments/assets/325d6b06-9c50-4c1e-b4ae-c82f93e204c8)
