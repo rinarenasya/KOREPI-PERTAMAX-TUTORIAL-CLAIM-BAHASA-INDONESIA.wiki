@@ -1,8 +1,7 @@
-Here's an aesthetically pleasing GitHub Markdown version of your tutorial:
 
 ---
 
-# 🌟 Micah Bot Verification Tutorial 🌟
+# 🌟 Paid Korepi Tutorial 🌟
 
 ### 1. Direct Access to `#🔑｜micah-bot-verify!`
 ![Step 1 Screenshot](https://github.com/user-attachments/assets/f2cea6bf-6080-4a15-af90-640f97ece128)
