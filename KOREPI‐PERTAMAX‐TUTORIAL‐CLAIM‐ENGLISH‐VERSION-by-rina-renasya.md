@@ -1,43 +1,33 @@
-# 1. FOR THOSE WHO HAVEN'T ENTERED THE KOREPI DISCORD,PLEASE SEE THE VIDEO (THOSE WHO HAVE ALREADY ENTERED KOREPI DISCORD CAN SKIP AND GO DIRECTLY TO STEP 2)
-![link video here](https://github.com/rinarenasya/KOREPI-PERTAMAX-TUTORIAL-CLAIM-BAHASA-INDONESIA/assets/159468276/4289e4dc-dd76-4b24-88ce-309eb96fde49)
+Here's an aesthetically pleasing GitHub Markdown version of your tutorial:
 
-# 2. FOR NEWS ON DISCORD, DON'T FORGET TO CLICK IT `show all channels` ✅
-![Screenshot 2024-02-08 234346](https://github.com/rinarenasya/KOREPI-PERTAMAX-TUTORIAL-CLAIM-BAHASA-INDONESIA/assets/159468276/a2f368ad-05bb-45c2-8171-b6385cbcf9cc)
+---
 
-# LINK VIDEO https://youtu.be/B-lXrkaSbTo (DON'T FORGET TO CLICK THE VIDEO LINK)
+# 🌟 Micah Bot Verification Tutorial 🌟
 
-# 3. FOR THOSE WHO HAVE BEEN 'bind free cards' CAN GO NEXT STEP 4
-![Screenshot 2024-02-17 165111](https://github.com/rinarenasya/KOREPI-PERTAMAX-TUTORIAL-CLAIM-BAHASA-INDONESIA/assets/159468276/7a42ce36-a307-4bbf-af10-5f7b133af2c6)
+### 1. Direct Access to `#🔑｜micah-bot-verify!`
+![Step 1 Screenshot](https://github.com/user-attachments/assets/f2cea6bf-6080-4a15-af90-640f97ece128)
 
-# 4. IF DONE CAN GO `#micah-bot-verif`
-![Screenshot 2024-02-08 235501](https://github.com/rinarenasya/KOREPI-PERTAMAX-TUTORIAL-CLAIM-BAHASA-INDONESIA/assets/159468276/6a8a6053-a0b6-4175-b924-10a5ee50f976)
+### 2. Select Option `1. Bind card str` (Make sure not to select the wrong option)
+![Step 2 Screenshot](https://github.com/user-attachments/assets/325d6b06-9c50-4c1e-b4ae-c82f93e204c8)
 
-# 5. click on number one 1 `Bind card str` (do not be Wrong)
-![Screenshot 2024-02-17 165241](https://github.com/rinarenasya/KOREPI-PERTAMAX-TUTORIAL-CLAIM-BAHASA-INDONESIA/assets/159468276/9bfd6545-dcd9-4afe-8fe9-750f61cffc9a)
+### 3. Enter the Provided Key Example: `micah-oc-XXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXX`
+![Example Key](https://github.com/user-attachments/assets/f897abbc-b77a-488e-9e09-edeace7b53fe)
 
+### 4. To Combine the New Key with the Previous Key, Click Option `2. Stack card(subscription time)` next to `get verification file` (Skip if only purchasing one)
+![Step 4 Screenshot](https://github.com/user-attachments/assets/7533622b-feb9-4134-ab10-7bba5d6c7250)
+- Enter the New Key: `micah-oc-XXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXX`
+![Enter New Key](https://github.com/rinarenasya/KOREPI-PERTAMAX-TUTORIAL-CLAIM-BAHASA-INDONESIA/assets/159468276/8c78809e-8b54-4ff6-af9d-73b3af929ef4)
 
-# 6. PUT KEY WHICH WAS GIVEN AFTER PURCHASING *EXAMPLE `micah-oc-XXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXX`
-![Screenshot 2024-02-17 170118](https://github.com/rinarenasya/KOREPI-PERTAMAX-TUTORIAL-CLAIM-BAHASA-INDONESIA/assets/159468276/8d725f27-bf9b-4f96-a1c3-a6520357c5b9)
+### 5. To Install the File, Refer to the Following Video
+![Video Tutorial Thumbnail](https://github.com/rinarenasya/KOREPI-PERTAMAX-TUTORIAL-CLAIM-BAHASA-INDONESIA/assets/159468276/e070fae3-b185-4b15-a751-6f459bf8e47d)
+- Watch the video [here](https://youtu.be/lG7z3gxVbzU).
 
-# 7. FOR COMBINING KEY NEW ONE WITH THE OLD KEY BEFORE CAN CLICK NUMBER 2 THE SIDE IS THE BUTTON `get verification file` THIS ONE `Stack cards (subscription time)` (IF YOU JUST BUY 1 KEY CAN SKIP THIS STEP)
-![Screenshot 2024-02-17 165241](https://github.com/rinarenasya/KOREPI-PERTAMAX-TUTORIAL-CLAIM-BAHASA-INDONESIA/assets/159468276/315fd01c-10da-4f07-98da-3c4ac5d061ec)
-# PUT KEY `micah-oc-XXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXX` the new one 
-![image](https://github.com/rinarenasya/KOREPI-PERTAMAX-TUTORIAL-CLAIM-BAHASA-INDONESIA/assets/159468276/8c78809e-8b54-4ff6-af9d-73b3af929ef4)
+### 6. To Check the Expiration Date of Your Cheat, Click Option `3. View subscription information` in `#micah-bot-verif`
+![Step 6 Screenshot](https://github.com/rinarenasya/KOREPI-PERTAMAX-TUTORIAL-CLAIM-BAHASA-INDONESIA/assets/159468276/9450fbc8-ef35-4a6b-a9c9-f2c27c1078a6)
+- It should look like this:
+![Subscription Info Example](https://github.com/rinarenasya/KOREPI-PERTAMAX-TUTORIAL-CLAIM-BAHASA-INDONESIA/assets/159468276/bdf1f75c-d155-4645-a465-21e34eacd732)
 
+### 📜 Feature List
+- Read the list of features [here](https://github.com/rinarenasya/KOREPI-PERTAMAX-TUTORIAL-CLAIM-BAHASA-INDONESIA/wiki/FEATURE-LIST).
 
-# 8. FOR HOW TO INSTALL THE CHEAT FILE YOU CAN SEE THE VIDEO. FOR WINDOWS 10 AND 11 SAME METHOD
-![link video here](https://github.com/rinarenasya/KOREPI-PERTAMAX-TUTORIAL-CLAIM-BAHASA-INDONESIA/assets/159468276/e070fae3-b185-4b15-a751-6f459bf8e47d)
-
-# LINK VIDEO https://youtu.be/lG7z3gxVbzU (DON'T FORGET TO CLICK THE VIDEO LINK)
-
-# 9.HOW TO CHECK WHEN WILL THE CHEAT GET EXPIRED CLICK NUMBER 3 IN `#micah-bot-verif`
-![Screenshot 2024-02-17 165241](https://github.com/rinarenasya/KOREPI-PERTAMAX-TUTORIAL-CLAIM-BAHASA-INDONESIA/assets/159468276/9450fbc8-ef35-4a6b-a9c9-f2c27c1078a6)
-
-
-# IF DONE IT WILL LOOK LIKE THIS
-![Screenshot 2024-02-13 202818](https://github.com/rinarenasya/KOREPI-PERTAMAX-TUTORIAL-CLAIM-BAHASA-INDONESIA/assets/159468276/bdf1f75c-d155-4645-a465-21e34eacd732)
-
-
-# YOU CAN READ THE FEATURE LIST HERE
-
-# [LIST FEATURE CLICK HERE](https://github.com/rinarenasya/KOREPI-PERTAMAX-TUTORIAL-CLAIM-BAHASA-INDONESIA/wiki/FEATURE-LIST)
+---
