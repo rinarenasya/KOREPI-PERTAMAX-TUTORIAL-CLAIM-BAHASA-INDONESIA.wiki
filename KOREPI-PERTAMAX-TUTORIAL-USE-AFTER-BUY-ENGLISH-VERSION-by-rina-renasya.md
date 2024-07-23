@@ -20,7 +20,7 @@ Here's an aesthetically pleasing GitHub Markdown version of your tutorial:
 
 ### 5. To Install the File, Refer to the Following Video
 ![Video Tutorial Thumbnail](https://github.com/rinarenasya/KOREPI-PERTAMAX-TUTORIAL-CLAIM-BAHASA-INDONESIA/assets/159468276/e070fae3-b185-4b15-a751-6f459bf8e47d)
-- Watch the video [here](https://youtu.be/lG7z3gxVbzU).
+- Watch video click [here](https://youtu.be/lG7z3gxVbzU).
 
 ### 6. To Check the Expiration Date of Your Cheat, Click Option `3. View subscription information` in `#micah-bot-verif`
 ![Step 6 Screenshot](https://github.com/rinarenasya/KOREPI-PERTAMAX-TUTORIAL-CLAIM-BAHASA-INDONESIA/assets/159468276/9450fbc8-ef35-4a6b-a9c9-f2c27c1078a6)
