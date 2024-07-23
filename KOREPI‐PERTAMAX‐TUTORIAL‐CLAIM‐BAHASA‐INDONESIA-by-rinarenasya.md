@@ -1,42 +1,32 @@
-# 1. YANG BELUM MASUK DISCORDNYA KOREPI DILIHAT VIDEONYA YA (YANG UDAH SKIP AJA LANGSUNG KE STEP 2)
-![link video here](https://github.com/rinarenasya/KOREPI-PERTAMAX-TUTORIAL-CLAIM-BAHASA-INDONESIA/assets/159468276/4289e4dc-dd76-4b24-88ce-309eb96fde49)
-# LINK VIDEO https://youtu.be/B-lXrkaSbTo (DI KLIK YA LINKNYA)
 
-# 2. YANG BARU JOIN JANGAN LUPA DI CENTANG YA KAK ✅
-![Screenshot 2024-02-08 234346](https://github.com/rinarenasya/KOREPI-PERTAMAX-TUTORIAL-CLAIM-BAHASA-INDONESIA/assets/159468276/a2f368ad-05bb-45c2-8171-b6385cbcf9cc)
+---
+# 🌟 Tutorial Verifikasi Bot Micah 🌟
 
-# 3. (UNTUK YANG SUDAH PENCET `bind free card`) BISA LANGSUNG LANJUT KE STEP 4 YA YANG BELUM TIDAK USAH DIPENCET 
-![Screenshot 2024-02-17 165111](https://github.com/rinarenasya/KOREPI-PERTAMAX-TUTORIAL-CLAIM-BAHASA-INDONESIA/assets/159468276/7a42ce36-a307-4bbf-af10-5f7b133af2c6)
-
-# 4. JIKA SUDAH LANGSUNG KEBAGIAN `#micah-bot-verif`
-![Screenshot 2024-02-08 235501](https://github.com/rinarenasya/KOREPI-PERTAMAX-TUTORIAL-CLAIM-BAHASA-INDONESIA/assets/159468276/6a8a6053-a0b6-4175-b924-10a5ee50f976)
-
-# 5. PENCET NO 1 `Bind card str` (JANGAN SALAH PENCET)
-![Screenshot 2024-02-17 165241](https://github.com/rinarenasya/KOREPI-PERTAMAX-TUTORIAL-CLAIM-BAHASA-INDONESIA/assets/159468276/9bfd6545-dcd9-4afe-8fe9-750f61cffc9a)
+### 1. Langsung ke Bagian `#🔑｜micah-bot-verify!`
+![Micah bot verify](https://github.com/user-attachments/assets/78ac70b6-9fb4-4e7b-a136-e19964b363ea)
 
 
-# 6. MASUKIN KEY YANG UDAH DI BERIKAN TADI CONTOH `micah-oc-XXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXX`
-![Screenshot 2024-02-17 170118](https://github.com/rinarenasya/KOREPI-PERTAMAX-TUTORIAL-CLAIM-BAHASA-INDONESIA/assets/159468276/8d725f27-bf9b-4f96-a1c3-a6520357c5b9)
+### 2. Pilih Opsi `1. Bind card str` (Jangan salah pilih)
+![Screenshot Langkah 2](https://github.com/user-attachments/assets/325d6b06-9c50-4c1e-b4ae-c82f93e204c8)
 
-# 7. UNTUK CARA PASANG FILENYA BISA DILIHAT VIDEO BERIKUT
-![link video here](https://github.com/rinarenasya/KOREPI-PERTAMAX-TUTORIAL-CLAIM-BAHASA-INDONESIA/assets/159468276/e070fae3-b185-4b15-a751-6f459bf8e47d)
-# LINK VIDEO https://youtu.be/lG7z3gxVbzU (DI KLIK YA LINKNYA)
+### 3. Masukkan Key yang Diberikan seller Contoh: `micah-oc-XXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXX`
+![Contoh Kunci](https://github.com/user-attachments/assets/f897abbc-b77a-488e-9e09-edeace7b53fe)
 
+### 4. Untuk Menggabungkan Key Baru dengan Kunci Sebelumnya, Klik Opsi `2. Stack card(subscription time)` di sebelah `get verification file` (Jika hanya membeli satu bisa dilewati)
+![Screenshot Langkah 4](https://github.com/user-attachments/assets/7533622b-feb9-4134-ab10-7bba5d6c7250)
+- Masukkan Kunci Baru: `micah-oc-XXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXX`
+![Masukkan Kunci Baru](https://github.com/rinarenasya/KOREPI-PERTAMAX-TUTORIAL-CLAIM-BAHASA-INDONESIA/assets/159468276/8c78809e-8b54-4ff6-af9d-73b3af929ef4)
 
-# TUTORIAL LAIN NYA
+### 5. Untuk Cara Pasang File, Lihat Video Berikut
+![Thumbnail Tutorial Video](https://github.com/rinarenasya/KOREPI-PERTAMAX-TUTORIAL-CLAIM-BAHASA-INDONESIA/assets/159468276/e070fae3-b185-4b15-a751-6f459bf8e47d)
+- Tonton videonya klik [disini](https://youtu.be/lG7z3gxVbzU).
 
-# UNTUK MENGGABUNGKAN KEY YANG BARU DENGAN KEY PERTAMAX SEBELUMNYA BISA KLIK NOMOR 2 YANG SAMPINGNYA TOMBOL `get verification file` YANG INI `Stack card(subscription time)`.
-![Screenshot 2024-02-17 165241](https://github.com/rinarenasya/KOREPI-PERTAMAX-TUTORIAL-CLAIM-BAHASA-INDONESIA/assets/159468276/315fd01c-10da-4f07-98da-3c4ac5d061ec)
-# MASUKIN KEY `micah-oc-XXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXX` yang baru 
-![image](https://github.com/rinarenasya/KOREPI-PERTAMAX-TUTORIAL-CLAIM-BAHASA-INDONESIA/assets/159468276/8c78809e-8b54-4ff6-af9d-73b3af929ef4)
+### 6. Untuk Mengecek Kapan Cheat Expired, Klik Opsi `3. View subscription information` di `#micah-bot-verif`
+![Screenshot Langkah 6](https://github.com/rinarenasya/KOREPI-PERTAMAX-TUTORIAL-CLAIM-BAHASA-INDONESIA/assets/159468276/9450fbc8-ef35-4a6b-a9c9-f2c27c1078a6)
+- Hasilnya akan terlihat seperti ini:
+![Contoh Info Langganan](https://github.com/rinarenasya/KOREPI-PERTAMAX-TUTORIAL-CLAIM-BAHASA-INDONESIA/assets/159468276/bdf1f75c-d155-4645-a465-21e34eacd732)
 
+### 📜 Daftar Fitur
+- Baca daftar fiturnya [disini](https://github.com/rinarenasya/KOREPI-PERTAMAX-TUTORIAL-CLAIM-BAHASA-INDONESIA/wiki/FEATURE-LIST).
 
-# CARA MENGECEK KAPAN CHEATNYA EXPIRED KLIK 3 DI `#micah-bot-verif` TOMBOl `View subscription information`
-![Screenshot 2024-02-17 165241](https://github.com/rinarenasya/KOREPI-PERTAMAX-TUTORIAL-CLAIM-BAHASA-INDONESIA/assets/159468276/9450fbc8-ef35-4a6b-a9c9-f2c27c1078a6)
-# JIKA SUDAH AKAN TERLIHAT SEPERTI INI
-![Screenshot 2024-02-13 202818](https://github.com/rinarenasya/KOREPI-PERTAMAX-TUTORIAL-CLAIM-BAHASA-INDONESIA/assets/159468276/bdf1f75c-d155-4645-a465-21e34eacd732)
-
-# CARA PAUSE CHEATNYA 
-![click here](https://github.com/rinarenasya/KOREPI-PERTAMAX-TUTORIAL-CLAIM-BAHASA-INDONESIA/assets/159468276/068d97a9-e321-42a2-a253-448fe5543707)
-
-# LINK VIDEO https://youtu.be/0llDQrIaCeI  (DI KLIK YA LINKNYA)
+---
