@@ -24,7 +24,8 @@
 ### 6. To Check the Expiration Date of Your Cheat, Click Option `3. View subscription information` in `#micah-bot-verif`
 ![Step 6 Screenshot](https://github.com/rinarenasya/KOREPI-PERTAMAX-TUTORIAL-CLAIM-BAHASA-INDONESIA/assets/159468276/9450fbc8-ef35-4a6b-a9c9-f2c27c1078a6)
 - It should look like this:
-![Subscription Info Example](https://github.com/rinarenasya/KOREPI-PERTAMAX-TUTORIAL-CLAIM-BAHASA-INDONESIA/assets/159468276/bdf1f75c-d155-4645-a465-21e34eacd732)
+![KOREPI LIFETIME](https://github.com/user-attachments/assets/800c4c83-5501-4442-ae96-44a96c2a1a90)
+
 
 ### 📜 Feature List
 - Read the list of features [here](https://github.com/rinarenasya/KOREPI-PERTAMAX-TUTORIAL-CLAIM-BAHASA-INDONESIA/wiki/FEATURE-LIST).
